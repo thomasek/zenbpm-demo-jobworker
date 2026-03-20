@@ -1,0 +1,18 @@
+zenbpm:
+  restUrl: http://localhost:8080/v1
+  restLoggingEnabled: true
+  grpcHost: localhost
+  grpcPort: 9090
+  grpcPlaintext: true
+  grpcLoggingEnabled: true
+  jobWorkerEnabled: true
+  otelEnabled: false
+  
+logging:
+  level:
+    root: INFO
+    org.zenbpm.rest: TRACE
+    org.zenbpm.grpc: TRACE
+
+server:
+  port: 8081
