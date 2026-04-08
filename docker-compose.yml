@@ -1,0 +1,18 @@
+services:
+  app:
+    build:
+      context: .
+    ports:
+      - "8081:8081"
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    environment:
+      - ZENBPM_GRPCHOST=host.docker.internal
+      - ZENBPM_GRPCPORT=9090
+      - ZENBPM_GRPCPLAINTEXT=true
+    networks:
+      - shared-net
+
+networks:
+  shared-net:
+    external: true
